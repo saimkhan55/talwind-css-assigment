@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind CSS v4 Hub</title>
+
+  <!-- script and style files links -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <!-- navbar start -->
+  <nav class="mt-4 ml-6 sm:ml-12 flex items-center justify-between mr-10">
+
+    <!-- Left side -->
+    <div class="flex items-center gap-2">
+      <i class="ri-tailwind-css-fill text-3xl text-sky-500"></i>
+      <h1 class="text-2xl font-bold tracking-tight text-slate-900">tailwindcss</h1>
+      <span class="text-[11px] font-semibold bg-slate-200 text-slate-700 px-2.5 py-0.5 rounded-full flex items-center">
+        v4.3
+      </span>
+    </div>
+
+    <!-- Right side -->
+    <div class="flex items-center gap-6 text-slate-600 text-sm font-medium">
+      <div class="hidden sm:flex items-center gap-2 px-3 py-1.5 bg-slate-100 rounded-lg cursor-pointer hover:bg-slate-200/80 transition-colors">
+        <i class="ri-search-line text-slate-400"></i>
+        <span class="text-xs text-slate-400 font-mono">Ctrl K</span>
+      </div>
+      <a href="#" class="hidden sm:block hover:text-sky-600 transition-colors">Docs</a>
+      <a href="#" class="hidden sm:block hover:text-sky-600 transition-colors">Blog</a>
+      <a href="#" class="hidden sm:block hover:text-sky-600 transition-colors">Showcase</a>
+      <a href="#" class="hidden sm:block hover:text-sky-600 transition-colors">Partners</a>
+      <a href="#" class="hidden sm:block border border-solid border-sky-200 bg-sky-50 px-3 py-0.5 rounded text-sky-700 hover:bg-sky-100 transition-colors">Plus</a>
+      <i class="ri-more-2-fill text-2xl sm:hidden cursor-pointer text-slate-700"></i>
+      <i class="hidden sm:block ri-github-fill text-2xl text-slate-400 hover:text-slate-900 cursor-pointer transition-colors"></i>
+    </div>
+
+  </nav>
+  <hr class="mt-4 border-slate-200">
+  <!-- navbar end -->
+
+
+  <!-- hero section start -->
+  <div class="ml-6 sm:ml-12 mt-20 max-w-5xl">
+    <h1 class="text-4xl font-extrabold tracking-tight sm:text-7xl lg:text-8xl text-slate-950 leading-tight text-balance">
+      Rapidly build modern websites <br class="hidden sm:block"> without ever leaving your HTML.
+    </h1>
+
+    <h3 class="mt-6 text-lg sm:text-xl text-slate-600 font-normal max-w-3xl leading-relaxed text-balance">
+      A utility-first CSS framework packed with classes like 
+      <span class="text-sky-600 font-mono bg-sky-50 px-1 rounded">flex</span>, 
+      <span class="text-sky-600 font-mono bg-sky-50 px-1 rounded">pt-4</span>, 
+      <span class="text-sky-600 font-mono bg-sky-50 px-1 rounded">text-center</span> and 
+      <span class="text-sky-600 font-mono bg-sky-50 px-1 rounded">rotate-90</span> that can be composed to build any design, directly in your markup.
+    </h3>
+
+    <div class="flex flex-col sm:flex-row gap-4 mt-8 items-start sm:items-center">
+      <button class="text-sm rounded-full bg-slate-900 text-white px-6 py-3 font-semibold hover:bg-slate-800 transition-colors cursor-pointer shadow-sm">
+        Get started
+      </button>
+      <div class="relative w-full sm:w-80">
+        <i class="ri-search-line absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+        <input placeholder="Quick search..." type="text" class="w-full border border-slate-200 rounded-full py-2.5 pl-10 pr-4 text-sm focus:outline-none focus:border-sky-500 bg-white transition-colors">
+      </div>
+    </div>
+  </div>
+  <hr class="mt-20 border-slate-200">
+  <!-- hero section end -->
+
+
+  <!-- card section start -->  
+  <p class="text-4xl text-gray-950 font-bold ml-6 sm:ml-12 mt-16 tracking-tight">Build anything</p>
+  
+  <div class="flex flex-col lg:flex-row gap-0 mt-6 mx-6 sm:ml-12 border border-slate-200 rounded-2xl overflow-hidden bg-white shadow-sm max-w-6xl">
+    
+    <!-- Code Editor side -->
+    <div class="bg-slate-950 p-6 w-full lg:w-1/2 flex flex-col justify-center">
+      <div class="flex gap-2 mb-4">
+        <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+        <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+        <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+      </div>
+
+      <pre class="text-xs sm:text-sm font-mono leading-6 overflow-x-auto text-slate-300"><code>&lt;<span class="text-rose-400">div</span> <span class="text-amber-400">class</span>=<span class="text-sky-400">"flex flex-col items-center gap-6 p-7 rounded-2xl"</span>&gt;
+  &lt;<span class="text-rose-400">div</span>&gt;
+    &lt;<span class="text-rose-400">img</span> <span class="text-amber-400">class</span>=<span class="text-sky-400">"size-48 shadow-xl rounded-md"</span> <span class="text-amber-400">src</span>=<span class="text-sky-400">"/img/cover.png"</span> /&gt;
+  &lt;/<span class="text-rose-400">div</span>&gt;
+  &lt;<span class="text-rose-400">div</span> <span class="text-amber-400">class</span>=<span class="text-sky-400">"flex items-center"</span>&gt;
+    &lt;<span class="text-rose-400">span</span> <span class="text-amber-400">class</span>=<span class="text-sky-400">"text-2xl font-medium"</span>&gt;Class Warfare&lt;/<span class="text-rose-400">span</span>&gt;
+    &lt;<span class="text-rose-400">span</span> <span class="text-sky-400">class</span>=<span class="text-sky-400">"text-sky-500"</span>&gt;The Anti-Patterns&lt;/<span class="text-rose-400">span</span>&gt;
+  &lt;/<span class="text-rose-400">div</span>&gt;
+&lt;/<span class="text-rose-400">div</span>&gt;</code></pre>
+    </div>
+
+    <!-- UI Preview side -->
+    <div class="bg-slate-50 flex items-center justify-center p-10 w-full lg:w-1/2 border-t lg:border-t-0 lg:border-l border-slate-200">
+      <div class="flex flex-col items-center gap-4 p-6 bg-white rounded-2xl shadow-md w-full max-w-sm border border-slate-100">
+        
+        <div class="w-full rounded-xl overflow-hidden relative bg-slate-800 p-2 flex gap-1 aspect-square items-center justify-center text-white">
+          <i class="ri-album-line text-6xl opacity-40"></i>
+          <div class="absolute top-3 left-3 right-3 flex justify-between text-slate-300 text-[10px] font-mono tracking-wider">
+            <span>THE ANTI-PATTERNS</span>
+            <span>NO. 4</span>
+          </div>
+        </div>
+
+        <div class="w-full text-center sm:text-left mt-2">
+          <h2 class="text-2xl font-bold text-slate-900">Class Warfare</h2>
+          <p class="text-sky-600 font-semibold text-sm mt-0.5">The Anti-Patterns</p>
+          <p class="text-slate-400 text-xs mt-1">No. 4 · 2026</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <hr class="mt-24 border-slate-200">
+  <!-- card section end -->
+
+
+  <!-- sponsors start -->
+  <div class="ml-6 sm:ml-12 max-w-4xl">
+    <h2 class="font-bold text-3xl tracking-tight md:text-4xl text-slate-900">
+      Supported by the best.
+    </h2>
+    <p class="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">
+      Tailwind is supported by incredible partners and sponsors who make it possible for a team of 
+      talented designers and engineers to maintain the framework full-time.
+    </p>
+    <button class="mt-6 text-white bg-slate-950 rounded-full py-2.5 px-5 font-semibold hover:bg-slate-800 transition-colors inline-flex items-center gap-1 text-sm cursor-pointer shadow-sm">
+      Become a sponsor <i class="ri-arrow-right-line text-xs"></i>
+    </button>
+  </div>
+
+  <!-- logo section start -->
+  <section class="ml-6 sm:ml-12 border-t border-l border-slate-200 mt-12 max-w-6xl rounded-tl-xl overflow-hidden bg-white shadow-xs">
+    <div class="grid grid-cols-2 sm:grid-cols-4">
+      <div class="flex items-center justify-center border-b border-r border-slate-200 px-6 py-8 hover:bg-slate-50 transition-colors font-bold text-slate-800 text-lg">shopify</div>
+      <div class="flex items-center justify-center border-b border-r border-slate-200 px-6 py-8 hover:bg-slate-50 transition-colors font-black tracking-widest text-slate-900 text-lg">MUX</div>
+      <div class="flex items-center justify-center border-b border-r border-slate-200 px-6 py-8 hover:bg-slate-50 transition-colors font-bold text-slate-800 text-lg gap-1.5"><i class="ri-focus-3-line text-sky-500"></i> clerk</div>
+      <div class="flex items-center justify-center border-b border-r border-slate-200 px-6 py-8 hover:bg-slate-50 transition-colors font-bold text-slate-800 text-lg text-center leading-tight">Syntax.</div>
+      <div class="flex items-center justify-center border-b border-r border-slate-200 px-6 py-8 hover:bg-slate-50 transition-colors font-semibold text-slate-700 text-sm gap-2"><i class="ri-google-fill text-base"></i> Google AI Studio</div>
+      <div class="flex items-center justify-center border-b border-r border-slate-200 px-6 py-8 hover:bg-slate-50 transition-colors font-bold text-slate-800 text-lg">Nutrient</div>
+      <div class="flex items-center justify-center border-b border-r border-slate-200 px-6 py-8 hover:bg-slate-50 transition-colors font-bold text-slate-800 text-lg">mintlify</div>
+      <div class="flex items-center justify-center border-b border-r border-slate-200 px-6 py-8 hover:bg-slate-50 transition-colors font-bold text-slate-800 text-lg">CodeRabbit</div>
+    </div>
+  </section>
+  <hr class="mt-24 border-slate-200">
+  <!-- logo section end -->
+
+
+  <!-- responsive section start -->
+  <div class="ml-6 sm:ml-12 max-w-6xl">
+    <div class="max-w-3xl flex items-start gap-5 mb-8">
+      <div class="shrink-0 p-3 bg-white border border-slate-200 rounded-xl text-slate-800 shadow-xs">
+        <i class="ri-smartphone-line text-2xl text-sky-600"></i>
+      </div>
+      <div>
+        <h2 class="text-2xl font-bold text-slate-900 mb-1">Responsive design</h2>
+        <p class="text-slate-500 text-base leading-relaxed">
+          Just throw a screen size prefix in front of literally any utility to apply it at a specific breakpoint.
+        </p>
+      </div>
+    </div>
+
+    <!-- House Preview Box -->
+    <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden max-w-3xl shadow-sm">
+      <div class="flex border-b border-slate-200 text-xs font-mono text-slate-400 bg-slate-50">
+        <span class="px-4 py-3 text-slate-700 font-medium bg-white border-r border-slate-200">Mobile</span>
+        <span class="px-4 py-3 border-r border-slate-200">sm</span>
+        <span class="px-4 py-3 border-r border-slate-200">md</span>
+        <span class="px-4 py-3">lg</span>
+      </div>
+
+      <div class="p-6 bg-slate-50/50">
+        <div class="bg-white rounded-xl border border-slate-100 shadow-xs overflow-hidden flex flex-col sm:flex-row">
+          <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=500&q=80" class="h-44 sm:w-48 object-cover shrink-0" alt="House">
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-rose-600">Entire house</p>
+              <h3 class="text-xl font-bold text-slate-900 mt-1">Beach House on Lake Huron</h3>
+              <p class="mt-2 text-sm text-slate-500 line-clamp-2 leading-relaxed">This sunny and spacious space is perfect for those looking for a comfy getaway.</p>
+            </div>
+            <div class="flex items-center justify-between mt-4 pt-3 border-t border-slate-50">
+              <span class="text-sm font-medium text-slate-700">★ 4.85 <span class="text-slate-400 font-normal">(128 reviews)</span></span>
+              <button class="bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold px-4 py-2 rounded-full transition-colors cursor-pointer">
+                Check availability
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <hr class="mt-24 border-slate-200">
+  <!-- responsive section end -->
+
+
+  <!-- split section (filters & dark mode) start -->
+  <div class="flex flex-col lg:flex-row gap-6 mx-6 sm:ml-12 mb-24 max-w-6xl">
+
+    <!-- Filters block -->
+    <div class="flex-1 flex flex-col border border-slate-200 rounded-2xl overflow-hidden bg-white shadow-sm">
+      <div class="p-6 flex gap-4 items-start">
+        <div class="p-3 bg-slate-50 rounded-xl text-slate-800"><i class="ri-contrast-drop-2-line text-xl text-sky-600"></i></div>
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 mb-1">Filters</h2>
+          <p class="text-slate-500 text-sm leading-relaxed">
+            Keep stacking filters like backdrop blurs and brightness adjustments seamlessly directly in markup.
+          </p>
+        </div>
+      </div>
+
+      <div class="mx-6 mb-6 p-6 bg-slate-50 rounded-xl flex-1 flex flex-col justify-center items-center">
+        <div class="relative rounded-xl overflow-hidden h-40 w-full max-w-xs shadow-md">
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&q=80" class="w-full h-full object-cover blur-xs brightness-95" alt="blur">
+          <div class="absolute inset-0 bg-slate-900/10 flex items-center justify-center">
+            <span class="font-mono text-xs text-white bg-slate-900/60 px-3 py-1 rounded-full backdrop-blur-xs">blur-xs brightness-95</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dark Mode block -->
+    <div class="flex-1 flex flex-col border border-slate-200 rounded-2xl overflow-hidden bg-white shadow-sm">
+      <div class="p-6 flex gap-4 items-start">
+        <div class="p-3 bg-slate-50 rounded-xl text-slate-800"><i class="ri-moon-clear-line text-xl text-sky-600"></i></div>
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 mb-1">Dark mode</h2>
+          <p class="text-slate-500 text-sm leading-relaxed">
+            Just stick <code class="bg-slate-100 text-rose-600 px-1.5 py-0.5 rounded text-xs font-mono">dark:</code> variant modifiers to control color switches.
+          </p>
+        </div>
+      </div>
+
+      <div class="mx-6 mb-6 p-6 bg-slate-900 rounded-xl flex-1 flex flex-col justify-center items-center">
+        <div class="w-full max-w-xs bg-slate-800 border border-slate-700 rounded-2xl p-5 shadow-xl text-white">
+          <div class="flex justify-between items-center text-slate-400 text-xs">
+            <span>Main Wallet</span>
+            <i class="ri-bank-card-line text-base"></i>
+          </div>
+          <p class="text-2xl font-bold mt-2">$20,568.72 <span class="text-xs font-normal text-slate-400">CAD</span></p>
+          <div class="mt-4 flex gap-2">
+            <button class="flex-1 bg-white text-slate-900 text-xs font-bold py-2 rounded-lg">Send</button>
+            <button class="flex-1 bg-slate-700 text-white text-xs font-bold py-2 rounded-lg">Request</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <!-- split section end -->
+
+
+  <!-- Theme variables start -->
+  <div class="mx-6 sm:ml-12 max-w-6xl border border-slate-200 rounded-2xl p-6 bg-white shadow-sm mb-24">
+    <div class="flex items-start gap-4">
+      <div class="p-3 bg-slate-50 rounded-xl text-slate-800"><i class="ri-terminal-box-line text-xl text-sky-600"></i></div>
+      <div>
+        <h3 class="text-xl font-bold text-slate-900 mb-1">CSS variables config</h3>
+        <p class="text-slate-500 text-sm">Theme extensions in v4 load direct through raw native custom variables mapping layer.</p>
+      </div>
+    </div>
+    <div class="mt-4 p-4 bg-slate-950 rounded-xl font-mono text-xs sm:text-sm text-emerald-400 leading-relaxed overflow-x-auto">
+      <pre><code><span class="text-slate-500">@theme</span> {
+  --color-accent-brand: #0284c7;
+  --font-custom-sans: <span class="text-sky-300">"Geist", sans-serif</span>;
+}</code></pre>
+    </div>
+  </div>
+  <!-- Theme variables end -->
+
+</body>
+</html>
